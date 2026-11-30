@@ -1,6 +1,6 @@
 # 当前证据审计
 
-审计记录最近更新于 2026-11-23
+审计记录最近更新于 2026-11-30
 
 ## 当前状态
 
@@ -10,18 +10,23 @@
 - OpenAI：34
 - 企业原始材料：17
 - IBM / Microsoft / AWS / Google Cloud：8
-- 深度案例：37
+- 深度案例：38
 - 标准案例：77
-- 概览案例：14
-- A级案例级直接来源：106
-- B级官方汇总来源：22
+- 概览案例：13
+- A级案例级直接来源：108
+- B级官方汇总来源：20
 - C/D级：0
 - 已记录独立核验：0
 - 技术方案参考：20
 
 A级表示案例可直接定位，不代表数字经过独立审计。
 
-## 2026-11-23 本次修订
+## 2026-11-30 修订
+
+- Moderna（openai-007）从报告汇总入口改为逐案例访谈，并补入股东信。采用企业版两个月内有 750 个 GPT，40% 的周活用户创建过 GPT。2025 年股东信披露公司累计编写超过 4,000 个，持续活跃数量未知。移除原条目中缺乏原文支持的向量检索架构。证据 B → A，详细度 6 → 11。[案例访谈](https://openai.com/index/moderna/) · [股东信](https://www.modernatx.com/media-center/all-media/blogs/moderna-2025-shareholder-letter)
+- Chip Ganassi Racing（openai-005）从客户故事首页改为车队专题。旧条目的单车超过 200 个传感器、每小时近十亿个数据点已定位到早期专题，保留为输入规模。各工具的上线范围改为未明确。11 月公布的扫描件转 CAD 为研发测试，按独立用途标注。证据 B → A，详细度 7 → 9。[车队专题](https://openai.com/index/chip-ganassi-racing/) · [研发进展](https://openai.com/index/accelerating-engineering-for-the-physical-world/)
+
+## 2026-11-23 修订
 
 - 新增 Stripe Minions。Stripe 于 2 月 19 日披露每周合并超过 1,300 个由助手编写、经工程师评审的 PR。记录了隔离开发机、固定检查和最多两轮 CI。数量属于当时的工程团队自报。[工程复盘](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2) · [官方 X 帖](https://x.com/stripe/status/2024574740417970462)
 - 修订 Indeed（openai-010）。原条目仅列为企业报告代表案例，未记录实验数字。现改用 Invite to Apply 专题，补入相对传统邀请的申请开始量提升 20%、下游成功指标提升 13%，以及独立一项模型对比中 token 用量下降 60%。证据 B → A，详细度 4 → 12。上述结果均由项目参与方披露。[案例原文](https://openai.com/index/indeed/)
@@ -51,7 +56,7 @@ A级表示案例可直接定位，不代表数字经过独立审计。
 
 ### 2. OpenAI 企业报告复用
 
-4条案例仍共同指向《The State of Enterprise AI 2025》汇总页。应补充案例级客户故事或报告章节位置。
+3条案例仍共同指向《The State of Enterprise AI 2025》汇总页。应补充案例级客户故事或报告章节位置。
 
 ### 3. 独立证据缺失
 
@@ -71,5 +76,5 @@ A级表示案例可直接定位，不代表数字经过独立审计。
 1. GE Aerospace：区分公司产量增长与Palantir系统贡献。
 2. PG&E：避免把整体野火影响面积下降直接归因于单一平台。
 3. Airbus：核对33%生产加速与17亿美元节省的具体时期和口径。
-4. OpenAI汇总页中的Moderna、Intercom、Lowe's与Oscar Health。
+4. OpenAI汇总页中的Intercom、Lowe's与Oscar Health。
 5. Palantir首页中的United Airlines、Fujitsu、Walgreens、Lowe's、AT&T、Parexel等案例深链接。

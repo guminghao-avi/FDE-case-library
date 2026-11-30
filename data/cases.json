@@ -4070,85 +4070,93 @@
     "industry": "体育/赛车",
     "scenario": "比赛日数据与策略工具",
     "fde": "明确FDE/伴随式部署",
-    "problem": "赛车拥有200+传感器，比赛每小时接近10亿数据点，工程师需要在比赛中快速读取并连接信息。",
-    "solution": "OpenAI研究人员与FDE直接和车队共建race-day tools，把实时数据、分析与工程师工作流连接起来。",
-    "human": "赛车工程师与策略团队做最终比赛决策。",
-    "result": "公开案例强调决策速度与数据访问改善，未给单一ROI。",
-    "maturity": "生产/现场使用",
-    "url": "https://openai.com/stories/",
+    "problem": "一次比赛周末会留下调校记录、传感器读数、车手反馈、模拟器结果和维修区表现。时间有限，工程师需要从多种资料中挑出值得验证的设定。 早期专题披露单车超过 200 个传感器，比赛中每小时产生接近十亿个数据点。",
+    "solution": "OpenAI 研究人员和工程师与车队专家共同开发比赛日工具，把不同来源的信息联系起来，帮助工程师缩小赛前测试范围。工程师、策略师和车手结合赛况判断如何行动。",
+    "human": "研究团队参与工具开发。工程师、策略师与车手负责解释结果、选取测试项目和作出现场决定。",
+    "result": "双方披露工具用于整理比赛信息和缩小测试范围。决策耗时、圈速和胜率的对照结果尚未披露。",
+    "maturity": "车队现场共建，具体工具上线范围未披露",
+    "url": "https://openai.com/index/chip-ganassi-racing/",
     "architecture": [
-      "赛车200+传感器 + 实时遥测/历史比赛数据",
-      "数据流标准化与可访问接口",
-      "FDE/研究团队和车队共同定义比赛日问题",
-      "AI工具按工程师问题调用/汇总相关数据并生成分析",
-      "工程师与策略团队结合赛况做最终决策",
-      "比赛后复盘，把新问题和工具需求反馈到下一轮"
+      "汇集车辆调校、传感器、车手反馈、模拟器及维修区资料",
+      "连接不同来源的信息供工程师查看",
+      "工程师选出值得赛前测试的方案",
+      "车队人员结合专业经验决定下一步"
     ],
     "components": [
-      "实时遥测数据",
-      "分析/检索工具",
-      "OpenAI模型",
-      "比赛日工作台",
-      "Human-in-the-loop"
+      "车队运行记录",
+      "传感器与模拟器数据",
+      "比赛日数据工具"
     ],
     "fde_actions": [
-      "直接进入车队场景，观察比赛日信息如何流动",
-      "和工程师共同选择时间敏感且能影响策略的查询/分析任务",
-      "把模型接上实时数据工具而不是依赖静态prompt",
-      "围绕比赛日延迟和可用性迭代交互",
-      "保留工程师作为最终策略责任人"
+      "与车队专家梳理时间紧张时要回答的问题",
+      "围绕既有资料共建数据工具",
+      "把查询结果交给车队选择测试方案"
     ],
     "reusable": [
-      "FDE最有价值时往往处在“数据很多但决策窗口很短”的现场",
-      "实时工具的关键指标是决策时延与可用性，不只是答案质量",
-      "与领域专家共建比通用助手更能形成壁垒"
+      "从团队需要做出的决定反推要连接的数据来源。",
+      "单独衡量输入规模、查询耗时和场上结果。"
     ],
-    "evidence": "中高：OpenAI公开明确出现Forward Deployed Engineer与车队共建race-day tools；底层具体技术栈未完整披露。",
-    "case_summary": "这个案例的关键不是单点使用AI，而是把“比赛日数据与策略工具”重构成可执行、可验证、有人类责任边界的生产工作流。",
+    "evidence": "合作专题列出 OpenAI FDE 与车队人员，并描述数据和人机分工。",
+    "case_summary": "Chip Ganassi Racing 与 OpenAI 共建比赛日数据工具，把赛车调校、车手反馈与比赛记录联系起来，帮助工程师选择测试方向。另有零件逆向建模试验，进展单列。",
     "industry_group": "媒体、营销与体育",
-    "maturity_stage": "已上线",
+    "maturity_stage": "未明确",
     "fde_relation": "明确FDE与伴随式部署",
-    "evidence_level": "B",
-    "evidence_label": "B级｜官方汇总来源",
+    "evidence_level": "A",
+    "evidence_label": "A级｜案例级直接来源",
     "source_record": {
-      "title": "Chip Ganassi Racing：比赛日数据与策略工具",
+      "title": "Chip Ganassi Racing × OpenAI",
       "publisher": "OpenAI",
-      "url": "https://openai.com/stories/",
-      "source_type": "厂商官方客户材料",
-      "directness": "汇总页或多案例报告",
-      "claim_origin": "厂商或客户公开披露",
+      "url": "https://openai.com/index/chip-ganassi-racing/",
+      "source_type": "厂商专题案例及客户访谈",
+      "directness": "案例级直接来源",
+      "claim_origin": "OpenAI 与车队项目成员披露",
       "independently_verified": false,
-      "accessed_at": "2026-09-19"
+      "accessed_at": "2026-11-30"
     },
     "analysis_boundary": {
-      "business_problem": "基于公开材料概括",
-      "solution": "基于公开材料概括",
-      "architecture": "公开信息与编辑推演混合",
-      "fde_actions": "FDE视角编辑推演",
-      "result": "厂商或客户披露"
+      "business_problem": "据客户访谈归纳",
+      "solution": "项目方披露",
+      "architecture": "按公开数据和决策流程整理，底层实现未知",
+      "fde_actions": "专题列有 FDE，个人具体分工未披露",
+      "result": "参与方说明及历史专题中的数据规模"
     },
     "verification_notes": [
-      "中高：OpenAI公开明确出现Forward Deployed Engineer与车队共建race-day tools；底层具体技术栈未完整披露。",
-      "当前链接为官方汇总入口，尚需补充可直接定位该案例的深链接或页码。"
+      "每小时近十亿个数据点描述赛车传感器数据量。",
+      "11 月 3 日披露的扫描件转 CAD 与二维图纸属于研发试验，不能当作比赛日工具的上线结果。"
     ],
-    "additional_sources": [],
-    "detail_score": 7,
+    "additional_sources": [
+      {
+        "title": "Chip Ganassi Racing × OpenAI · Driven by data (earlier feature)",
+        "url": "https://openai.com/he-IL/index/chip-ganassi-racing/"
+      },
+      {
+        "title": "Accelerating engineering for the physical world",
+        "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/"
+      },
+      {
+        "title": "OpenAI on X · 2026-11-03",
+        "url": "https://x.com/OpenAI/status/2117692483685757188"
+      },
+      {
+        "title": "OpenAI stories",
+        "url": "https://openai.com/stories/"
+      }
+    ],
+    "detail_score": 9,
     "detail_level": "standard",
     "detail_label": "标准案例｜可参考但仍有缺口",
     "detail_dimensions": {
-      "business_context": 1,
-      "solution_workflow": 1,
-      "technical_workflow": 2,
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
       "human_governance": 1,
       "measured_outcome": 1,
-      "source_traceability": 1
+      "source_traceability": 2
     },
     "missing_details": [
-      "业务背景",
-      "改造流程",
+      "技术工作流",
       "人机与治理",
-      "量化结果",
-      "来源可定位性"
+      "量化结果"
     ]
   },
   {
@@ -4250,88 +4258,93 @@
     "source": "OpenAI",
     "company": "Moderna",
     "industry": "生命科学",
-    "scenario": "研究与企业知识工作",
+    "scenario": "员工自建 GPT：合同摘要、政策查询与研究辅助",
     "fde": "企业部署案例",
-    "problem": "药企希望将生成式AI扩展到研究、分析和员工日常工作。",
-    "solution": "ChatGPT Enterprise与内部GPT/工作流用于研究、知识和企业职能。",
-    "human": "科研与职能团队保留科学和合规判断。",
-    "result": "OpenAI 2025企业AI报告将其列为代表案例。",
+    "problem": "法务和业务人员需要读懂合同、查询分散在数百份文件里的内部政策。已有内部聊天工具 mChat，公司要决定继续自行开发，还是让业务人员直接搭建专用助手。",
+    "solution": "团队让员工试用 mChat、Copilot 和 ChatGPT Enterprise，再推广员工偏好的企业版。业务团队建立合同摘要助手和政策问答助手，推广团队通过培训、内部论坛和各业务线答疑帮助员工上手。",
+    "human": "员工参与工具评选并创建专用助手。合同助手提供可读摘要，原文没有披露合同签署权限变更。临床团队主导 Dose ID 试点的复核。",
+    "result": "OpenAI 的 2024 年案例披露，采用企业版两个月内，公司有 750 个 GPT，40% 的周活用户创建过 GPT。Moderna 在 2025 年股东信中披露全公司累计编写超过 4,000 个 GPT。活跃 GPT 数、节省工时和合同审阅准确率均未披露。",
     "maturity": "规模化",
-    "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
+    "url": "https://openai.com/index/moderna/",
     "architecture": [
-      "SOP / 历史案例 / 专家访谈",
-      "文档解析、切分与元数据标注",
-      "Embedding / 语义索引",
-      "按当前问题检索相似案例与规则",
-      "LLM基于证据生成建议并附出处",
-      "专家确认 → 新经验回写知识库"
+      "员工通过企业工作区使用专用 GPT",
+      "合同助手生成供业务人员阅读的摘要",
+      "政策助手回答员工对内部政策的提问",
+      "临床试点另由研究团队复核辅助分析"
     ],
     "components": [
-      "知识库/RAG",
-      "Embedding/向量检索",
-      "权限与元数据",
-      "LLM",
-      "专家审核"
+      "ChatGPT Enterprise",
+      "Contract Companion",
+      "Policy Bot",
+      "Dose ID"
     ],
     "fde_actions": [
-      "跟岗识别“什么时候员工会去找老师傅”",
-      "访谈专家，把隐性判断条件转成可检索案例和规则",
-      "设计知识粒度、标签、版本和权限，而不是只做文档上传",
-      "用真实问题做召回率/答案可用性验证",
-      "把反馈、错答和新案例持续回灌"
+      "组织员工对比三种工具",
+      "通过提示词比赛选出内部推广人员",
+      "组织线上与现场培训",
+      "在业务线设答疑时段",
+      "用内部论坛交流实际用例"
     ],
     "reusable": [
-      "先选高频、高成本、可验证的窄流程",
-      "能用确定性工具验证的步骤，不让模型自评",
-      "高风险动作保留人工责任",
-      "把每次人工修正变成后续可检索的上下文/规则"
+      "用员工试用结果辅助选型。",
+      "分别跟踪创建者、创建数量和实际持续使用。"
     ],
-    "evidence": "公开资料确认业务流程；技术组件为基于公开描述的架构抽象",
-    "case_summary": "这个案例的关键不是单点使用AI，而是把“研究与企业知识工作”重构成可执行、可验证、有人类责任边界的生产工作流。",
+    "evidence": "OpenAI 的逐案例访谈披露应用和早期采用指标，Moderna 股东信补充后续创建规模。",
+    "case_summary": "Moderna 从集中开发的聊天工具转向业务人员自建助手，合同摘要和政策查询已在案例中披露。两个披露时点可以观察创建规模，单个助手的使用频率与业务效果仍未知。",
     "industry_group": "医疗与生命科学",
     "maturity_stage": "规模化",
     "fde_relation": "企业部署案例",
-    "evidence_level": "B",
-    "evidence_label": "B级｜官方汇总来源",
+    "evidence_level": "A",
+    "evidence_label": "A级｜案例级直接来源",
     "source_record": {
-      "title": "Moderna：研究与企业知识工作",
+      "title": "Moderna and OpenAI partner to accelerate the development of life-saving treatments",
       "publisher": "OpenAI",
-      "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
-      "source_type": "厂商官方客户材料",
-      "directness": "汇总页或多案例报告",
-      "claim_origin": "厂商或客户公开披露",
+      "url": "https://openai.com/index/moderna/",
+      "source_type": "厂商专题案例及客户访谈",
+      "directness": "案例级直接来源",
+      "claim_origin": "OpenAI 与 Moderna 管理团队披露",
       "independently_verified": false,
-      "accessed_at": "2026-09-19"
+      "accessed_at": "2026-11-30"
     },
     "analysis_boundary": {
-      "business_problem": "基于公开材料概括",
-      "solution": "基于公开材料概括",
-      "architecture": "公开信息与编辑推演混合",
-      "fde_actions": "FDE视角编辑推演",
-      "result": "厂商或客户披露"
+      "business_problem": "据客户访谈归纳",
+      "solution": "项目方披露",
+      "architecture": "按公开功能与用途整理，未披露底层检索实现",
+      "fde_actions": "按实际推广工作归纳，未披露 FDE 职称",
+      "result": "项目方披露的采用与创建指标"
     },
     "verification_notes": [
-      "公开资料确认业务流程；技术组件为基于公开描述的架构抽象",
-      "当前链接为官方汇总入口，尚需补充可直接定位该案例的深链接或页码。"
+      "40% 的分母是周活用户。",
+      "两份材料的观察时点和计数措辞不同，不能据此计算生产应用增长率。",
+      "公司范围的推广和 Dose ID 的试点状态应分开记录。"
     ],
-    "additional_sources": [],
-    "detail_score": 6,
-    "detail_level": "overview",
-    "detail_label": "概览案例｜作为线索使用",
+    "additional_sources": [
+      {
+        "title": "Moderna 2025 Shareholder Letter",
+        "url": "https://www.modernatx.com/media-center/all-media/blogs/moderna-2025-shareholder-letter"
+      },
+      {
+        "title": "The state of enterprise AI 2025",
+        "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/"
+      },
+      {
+        "title": "Moderna on X · 2024-04-24",
+        "url": "https://x.com/moderna_tx/status/1783119587128529019"
+      }
+    ],
+    "detail_score": 11,
+    "detail_level": "deep",
+    "detail_label": "深度案例｜关键链路较完整",
     "detail_dimensions": {
-      "business_context": 1,
-      "solution_workflow": 1,
-      "technical_workflow": 2,
-      "human_governance": 0,
-      "measured_outcome": 1,
-      "source_traceability": 1
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
+      "human_governance": 2,
+      "measured_outcome": 2,
+      "source_traceability": 2
     },
     "missing_details": [
-      "业务背景",
-      "改造流程",
-      "人机与治理",
-      "量化结果",
-      "来源可定位性"
+      "技术工作流"
     ]
   },
   {

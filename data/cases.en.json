@@ -4070,85 +4070,93 @@
     "industry": "Sports/car racing",
     "scenario": "Match Day Data and Strategy Tool",
     "fde": "Explicit FDE / embedded deployment",
-    "problem": "With 200+ sensors, close to 1 billion data points per hour in the race, engineers need to quickly read and connect information during the race.",
-    "solution": "OpenAI researchers worked with FDE directly and in a convoy to build race-day downs, linking real-time data, analysis and engineers ' workflows.",
-    "human": "Chasing engineers make final decisions with the strategy team.",
-    "result": "Public cases emphasize improved decision-making speed and access to data, without giving a single ROI.",
-    "maturity": "In production / on-site use",
-    "url": "https://openai.com/stories/",
+    "problem": "Each race weekend produces setup logs, sensor readings, driver feedback, simulator results and pit-crew data. Engineers have limited time to choose which setup ideas merit testing. An earlier feature reports over 200 sensors and nearly one billion data points per car per race hour.",
+    "solution": "OpenAI and CGR specialists are building tools that connect race-operation data and narrow the options worth testing before a race. Engineers, strategists and drivers interpret the evidence and decide how to proceed.",
+    "human": "Researchers help build the tools. Engineers, strategists and drivers interpret results and make the testing and race decisions.",
+    "result": "The partners describe support for finding information and selecting tests. They give no controlled decision-time, lap-time or win-rate results.",
+    "maturity": "Field collaboration. Tool-by-tool production coverage undisclosed.",
+    "url": "https://openai.com/index/chip-ganassi-racing/",
     "architecture": [
-      "200+ Sensors + Real-time telemetry/historical competition data",
-      "Standardizing data streams and accessible interfaces",
-      "FDE/Research team and motorcade jointly define competition day issues",
-      "AI tool calls/summates relevant data by engineer problem and generates analysis",
-      "The engineers and the strategy team make the final decisions.",
-      "Recapitulate after the game and feed back to the next round with new questions and tools."
+      "Gather setup, sensor, driver, simulator and pit-crew information",
+      "Connect sources for the engineering team",
+      "Narrow the options to test before a race",
+      "Team members interpret results and decide next steps"
     ],
     "components": [
-      "Real-time telemetry data",
-      "Analytical/retrieval tools",
-      "OpenAI Model",
-      "Game Day Workstation",
-      "Human-in-the-loop"
+      "Race-operation records",
+      "Sensor and simulator data",
+      "Race-day tools"
     ],
     "fde_actions": [
-      "Go straight into the motorcade and see how information flows on the day of the game.",
-      "Together with engineers, select time-sensitive query/analyse tasks that influence policy",
-      "Connect models to real-time data tools instead of relying on static prompt",
-      "Interact around delays and availability on the day of the game",
-      "Keep the engineer as the ultimate strategic responsible."
+      "Work with team specialists on time-sensitive questions",
+      "Build tools around existing race-operation records",
+      "Support the team's selection of tests"
     ],
     "reusable": [
-      "When FDE's most valuable, it's often on the scene of \"many data but short decision-making windows.\"",
-      "The key indicator for real-time tools is the delay in decision-making and availability, not just the quality of the answers",
-      "Building with experts in the field is more a barrier than a general assistant."
+      "Start with the team's decision to identify data sources.",
+      "Measure input volume, time to insight and on-track outcomes separately."
     ],
-    "evidence": "Mid-high: OpenAI has made it clear that Forward Deployed Engineer is working with the convoy to build race-day downhills; the bottom specific technology store is not fully disclosed.",
-    "case_summary": "The key to this case is not the single-point use of AI, but the re-establishment of “race date data and strategy tools” as an enforceable, verifiable production stream with boundaries of human responsibility.",
+    "evidence": "The collaboration feature names an OpenAI FDE and CGR staff and describes data sources and decision roles.",
+    "case_summary": "Chip Ganassi Racing and OpenAI connect setup information, driver feedback and race records to inform test selection. A separate engineering pilot explores reconstructing parts.",
     "industry_group": "Media, marketing and sports",
-    "maturity_stage": "In production",
+    "maturity_stage": "Not specified",
     "fde_relation": "Explicit FDE with embedded delivery",
-    "evidence_level": "B",
-    "evidence_label": "Level B | Official aggregate source",
+    "evidence_level": "A",
+    "evidence_label": "Level A | Direct case source",
     "source_record": {
-      "title": "Chip Ganassi Racing: Game Day data and strategy tool",
+      "title": "Chip Ganassi Racing × OpenAI",
       "publisher": "OpenAI",
-      "url": "https://openai.com/stories/",
-      "source_type": "Vendors ' official customer information",
-      "directness": "Summary page or multiple case reports",
-      "claim_origin": "Public disclosure by manufacturer or customer",
+      "url": "https://openai.com/index/chip-ganassi-racing/",
+      "source_type": "Vendor case study with customer interviews",
+      "directness": "Direct case source",
+      "claim_origin": "OpenAI and CGR participants",
       "independently_verified": false,
-      "accessed_at": "2026-09-19"
+      "accessed_at": "2026-11-30"
     },
     "analysis_boundary": {
-      "business_problem": "Summary based on public material",
-      "solution": "Summary based on public material",
-      "architecture": "Public information mixed with editing",
-      "fde_actions": "FDE perspective editor extension",
-      "result": "Vendor or customer disclosure"
+      "business_problem": "Summarized from customer interviews",
+      "solution": "Reported by project participants",
+      "architecture": "Documented data and decision flow. Internal implementation undisclosed.",
+      "fde_actions": "An FDE is listed on the project. Individual responsibilities unspecified.",
+      "result": "Participant account and input volume from earlier feature"
     },
     "verification_notes": [
-      "Mid-high: OpenAI has made it clear that Forward Deployed Engineer is working with the convoy to build race-day downhills; the bottom specific technology store is not fully disclosed.",
-      "The current link is the official aggregation entrance, and a deep link or page number that directly locates the case has yet to be added."
+      "Nearly one billion points per hour describes race-car data volume.",
+      "The November 3 scan-to-CAD and drawing workflow is an R&D test separate from race-day tool deployment."
     ],
-    "additional_sources": [],
-    "detail_score": 7,
+    "additional_sources": [
+      {
+        "title": "Chip Ganassi Racing × OpenAI · Driven by data (earlier feature)",
+        "url": "https://openai.com/he-IL/index/chip-ganassi-racing/"
+      },
+      {
+        "title": "Accelerating engineering for the physical world",
+        "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/"
+      },
+      {
+        "title": "OpenAI on X · 2026-11-03",
+        "url": "https://x.com/OpenAI/status/2117692483685757188"
+      },
+      {
+        "title": "OpenAI stories",
+        "url": "https://openai.com/stories/"
+      }
+    ],
+    "detail_score": 9,
     "detail_level": "standard",
     "detail_label": "Standard case | Useful reference with remaining gaps",
     "detail_dimensions": {
-      "business_context": 1,
-      "solution_workflow": 1,
-      "technical_workflow": 2,
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
       "human_governance": 1,
       "measured_outcome": 1,
-      "source_traceability": 1
+      "source_traceability": 2
     },
     "missing_details": [
-      "Business context",
-      "Transformation workflow",
+      "Technical workflow",
       "Human roles & governance",
-      "Measured outcomes",
-      "Source traceability"
+      "Measured outcomes"
     ]
   },
   {
@@ -4250,88 +4258,93 @@
     "source": "OpenAI",
     "company": "Moderna",
     "industry": "Life sciences",
-    "scenario": "Research and corporate knowledge",
+    "scenario": "Employee-built GPTs for contracts, policies and research support",
     "fde": "Enterprise deployment",
-    "problem": "The pharmaceutical company hopes to extend generative AI to research, analysis and the daily work of staff.",
-    "solution": "ChatGPT Enterprise and internal GPS/workstreams are used for research, knowledge and business functions.",
-    "human": "Scientific research and functional teams retain scientific and compliance judgements.",
-    "result": "The OpenAI 2025 Enterprise AI reported it as a representative case.",
+    "problem": "Employees needed readable contract summaries and answers from hundreds of policy documents. Moderna also had to decide whether to extend its internal mChat tool or let business teams build their own assistants.",
+    "solution": "Employees tested mChat, Copilot and ChatGPT Enterprise. Moderna expanded access to the preferred product. Teams created assistants for contract summaries and policy questions, with training, an internal forum and office hours to support adoption.",
+    "human": "Employees evaluated the tools and created assistants. The contract tool produces summaries, and the source describes no change to signing authority. The clinical team led reviews in the separate Dose ID pilot.",
+    "result": "OpenAI reported 750 GPTs within two months of adoption in 2024, with 40% of weekly active users creating GPTs. Moderna's 2025 shareholder letter reported over 4,000 GPTs written company-wide. Neither count measures active assistants, time saved or contract-review accuracy.",
     "maturity": "Scaled",
-    "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
+    "url": "https://openai.com/index/moderna/",
     "architecture": [
-      "SOP / History Case / Expert Interview",
-      "Document Parsing, Cutting and Metadata Tags",
-      "Embedding / semantic index",
-      "Retrieving similar cases and rules based on current questions",
-      "LLM is evidence-based advice and attachment",
-      "• Rewrite the knowledge base of the new experience"
+      "Employees access custom GPTs in the enterprise workspace",
+      "The contract assistant produces summaries for business users",
+      "A policy assistant answers employee questions",
+      "A separate clinical pilot routes supporting analysis to study-team review"
     ],
     "components": [
-      "Knowledge base/RAG",
-      "Embedding/vector search",
-      "Permissions and metadata",
-      "LLM",
-      "Expert review"
+      "ChatGPT Enterprise",
+      "Contract Companion",
+      "Policy Bot",
+      "Dose ID"
     ],
     "fde_actions": [
-      "\"When will the staff come to see the teacher?\"",
-      "Interviews with experts to convert tacit judgment into searchable cases and rules",
-      "Design knowledge particles, labels, versions and privileges instead of simply uploading documents",
-      "Recall rate/Application of answers using real questions",
-      "Keep feeding back feedback, wrong answers and new cases."
+      "Compare three tools with users",
+      "Recruit internal champions through a prompt contest",
+      "Run online and in-person training",
+      "Hold office hours in business lines",
+      "Use an internal forum to share use cases"
     ],
     "reusable": [
-      "HF, high-cost, verifiable narrow-flow selection",
-      "Steps that can be validated with a certainty tool to prevent model self-assessment",
-      "Retain manual responsibility for high-risk actions",
-      "For each manual amendment to follow-up searchable context/rules"
+      "Use employee trials to inform product selection.",
+      "Track creators, assistants created and ongoing use separately."
     ],
-    "evidence": "Public information confirming business processes; technical components are abstract architecture based on public description",
-    "case_summary": "The key to this case is not the single-point use of AI, but the re-establishment of “research and corporate knowledge” as an enforceable, verifiable production stream with boundaries of human responsibility.",
+    "evidence": "OpenAI's case study describes use cases and early adoption. Moderna's shareholder letter gives a later count.",
+    "case_summary": "Moderna moved from an internally built chatbot toward employee-built assistants for tasks including contract summaries and policy questions. Two disclosures document creation at different dates. Per-assistant usage and business impact remain unknown.",
     "industry_group": "Healthcare & Life Sciences",
     "maturity_stage": "Scaled",
     "fde_relation": "Enterprise deployment",
-    "evidence_level": "B",
-    "evidence_label": "Level B | Official aggregate source",
+    "evidence_level": "A",
+    "evidence_label": "Level A | Direct case source",
     "source_record": {
-      "title": "Moderna: Research and corporate knowledge",
+      "title": "Moderna and OpenAI partner to accelerate the development of life-saving treatments",
       "publisher": "OpenAI",
-      "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
-      "source_type": "Vendors ' official customer information",
-      "directness": "Summary page or multiple case reports",
-      "claim_origin": "Public disclosure by manufacturer or customer",
+      "url": "https://openai.com/index/moderna/",
+      "source_type": "Vendor case study with customer interviews",
+      "directness": "Direct case source",
+      "claim_origin": "Reported by OpenAI and Moderna",
       "independently_verified": false,
-      "accessed_at": "2026-09-19"
+      "accessed_at": "2026-11-30"
     },
     "analysis_boundary": {
-      "business_problem": "Summary based on public material",
-      "solution": "Summary based on public material",
-      "architecture": "Public information mixed with editing",
-      "fde_actions": "FDE perspective editor extension",
-      "result": "Vendor or customer disclosure"
+      "business_problem": "Summarized from customer interviews",
+      "solution": "Reported by project participants",
+      "architecture": "Functional description only. Retrieval implementation undisclosed.",
+      "fde_actions": "Editorial grouping of rollout activities. FDE job title undisclosed.",
+      "result": "Participant-reported adoption and creation metrics"
     },
     "verification_notes": [
-      "Public information confirming business processes; technical components are abstract architecture based on public description",
-      "The current link is the official aggregation entrance, and a deep link or page number that directly locates the case has yet to be added."
+      "The denominator for 40% is weekly active users.",
+      "The disclosures use different dates and counting language. A production growth rate cannot be derived.",
+      "Company-wide rollout and the Dose ID pilot have different deployment scopes."
     ],
-    "additional_sources": [],
-    "detail_score": 6,
-    "detail_level": "overview",
-    "detail_label": "Overview case | Use as a research lead",
+    "additional_sources": [
+      {
+        "title": "Moderna 2025 Shareholder Letter",
+        "url": "https://www.modernatx.com/media-center/all-media/blogs/moderna-2025-shareholder-letter"
+      },
+      {
+        "title": "The state of enterprise AI 2025",
+        "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/"
+      },
+      {
+        "title": "Moderna on X · 2024-04-24",
+        "url": "https://x.com/moderna_tx/status/1783119587128529019"
+      }
+    ],
+    "detail_score": 11,
+    "detail_level": "deep",
+    "detail_label": "Deep case | Key delivery chain is substantially documented",
     "detail_dimensions": {
-      "business_context": 1,
-      "solution_workflow": 1,
-      "technical_workflow": 2,
-      "human_governance": 0,
-      "measured_outcome": 1,
-      "source_traceability": 1
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
+      "human_governance": 2,
+      "measured_outcome": 2,
+      "source_traceability": 2
     },
     "missing_details": [
-      "Business context",
-      "Transformation workflow",
-      "Human roles & governance",
-      "Measured outcomes",
-      "Source traceability"
+      "Technical workflow"
     ]
   },
   {
