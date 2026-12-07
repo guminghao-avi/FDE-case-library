@@ -4441,88 +4441,90 @@
     "source": "OpenAI",
     "company": "Lowe's",
     "industry": "Retail",
-    "scenario": "Staff and client AI experience",
+    "scenario": "Online project advice with Mylow and in-store support with Companion",
     "fde": "Enterprise deployment",
-    "problem": "Large retailing requires faster delivery of goods, services and in-house knowledge to employees and clients.",
-    "solution": "Embedding OpenAI capabilities into retail knowledge and service settings.",
-    "human": "Shopkeepers and operational staff handle complex/responsible tasks.",
-    "result": "OpenAI 2025 Enterprise AI report represents one of the cases.",
+    "problem": "Shoppers ask about project steps, product specifications and local availability. New associates need answers across categories while helping customers in the aisle. Online shoppers need advice suited to their project.",
+    "solution": "Lowe’s offers Mylow to shoppers on its website and app. Associates use Companion on sales-floor devices to look up products and inventory while advising a customer. Lowe’s later added voice features and Spanish-language questions and answers.",
+    "human": "Online shoppers ask Mylow directly. In stores, associates use the customer's project description to look up information and discuss options. Shoppers choose what to buy.",
+    "result": "In May 2025 Lowe’s announced availability for associates across more than 1,700 stores. On May 20, 2026 management reported over five million associate questions since launch. Answer accuracy and time saved per interaction were not disclosed.",
     "maturity": "In production",
-    "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
+    "url": "https://corporate.lowes.com/newsroom/press-releases/lowes-deploys-first-scale-ai-assistant-retail-associates-05-05-25",
     "architecture": [
-      "SOP / History Case / Expert Interview",
-      "Document Parsing, Cutting and Metadata Tags",
-      "Embedding / semantic index",
-      "Retrieving similar cases and rules based on current questions",
-      "LLM is evidence-based advice and attachment",
-      "• Rewrite the knowledge base of the new experience"
+      "Shoppers access Mylow on the website or app",
+      "Mylow provides project and product guidance",
+      "Associates use Companion on store devices to look up products or inventory",
+      "Associates discuss options with the shopper in context"
     ],
     "components": [
-      "Knowledge base/RAG",
-      "Embedding/vector search",
-      "Permissions and metadata",
-      "LLM",
-      "Expert review"
+      "Mylow",
+      "Mylow Companion",
+      "Associate sales-floor devices"
     ],
     "fde_actions": [
-      "\"When will the staff come to see the teacher?\"",
-      "Interviews with experts to convert tacit judgment into searchable cases and rules",
-      "Design knowledge particles, labels, versions and privileges instead of simply uploading documents",
-      "Recall rate/Application of answers using real questions",
-      "Keep feeding back feedback, wrong answers and new cases."
+      "Bring the shopper assistant into existing shopping channels",
+      "Adapt Companion for sales-floor devices and roll it out to stores",
+      "Add voice features and Spanish support for associates"
     ],
     "reusable": [
-      "HF, high-cost, verifiable narrow-flow selection",
-      "Steps that can be validated with a certainty tool to prevent model self-assessment",
-      "Retain manual responsibility for high-risk actions",
-      "For each manual amendment to follow-up searchable context/rules"
+      "Give shoppers and associates distinct entry points.",
+      "Track store coverage, question volume and answer quality separately."
     ],
-    "evidence": "Public information confirming business processes; technical components are abstract architecture based on public description",
-    "case_summary": "The key to this case is not the single-point use of AI, but the re-establishment of the “staff-client AI experience” into an enforceable, verifiable production stream with boundaries of human responsibility.",
+    "evidence": "Store coverage comes from the launch announcement and question volume from page 6 of the earnings call.",
+    "case_summary": "Lowe’s offers project guidance to online shoppers and equips associates with an in-store assistant for products and inventory. Its disclosures identify the associate rollout and cumulative question volume.",
     "industry_group": "Retail & Consumer",
     "maturity_stage": "In production",
     "fde_relation": "Enterprise deployment",
-    "evidence_level": "B",
-    "evidence_label": "Level B | Official aggregate source",
+    "evidence_level": "A",
+    "evidence_label": "Level A | Direct case source",
     "source_record": {
-      "title": "Lowe's: Staff and client AI experience",
-      "publisher": "OpenAI",
-      "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
-      "source_type": "Vendors ' official customer information",
-      "directness": "Summary page or multiple case reports",
-      "claim_origin": "Public disclosure by manufacturer or customer",
+      "title": "Lowe’s deploys first at-scale AI assistant for retail associates",
+      "publisher": "Lowe’s",
+      "url": "https://corporate.lowes.com/newsroom/press-releases/lowes-deploys-first-scale-ai-assistant-retail-associates-05-05-25",
+      "source_type": "Company launch announcement",
+      "directness": "Direct case source",
+      "claim_origin": "Reported by Lowe’s",
       "independently_verified": false,
-      "accessed_at": "2026-09-19"
+      "accessed_at": "2026-12-07"
     },
     "analysis_boundary": {
-      "business_problem": "Summary based on public material",
-      "solution": "Summary based on public material",
-      "architecture": "Public information mixed with editing",
-      "fde_actions": "FDE perspective editor extension",
-      "result": "Vendor or customer disclosure"
+      "business_problem": "Summarized from company and vendor materials",
+      "solution": "Features reported by Lowe’s",
+      "architecture": "Functional summary. Retrieval implementation undisclosed.",
+      "fde_actions": "Grouped from rollout activities. Delivery roles undisclosed.",
+      "result": "Company announcement and management commentary"
     },
     "verification_notes": [
-      "Public information confirming business processes; technical components are abstract architecture based on public description",
-      "The current link is the official aggregation entrance, and a deep link or page number that directly locates the case has yet to be added."
+      "The cumulative question count covers the associate tool only.",
+      "Availability across stores does not establish the number of active associates."
     ],
-    "additional_sources": [],
-    "detail_score": 6,
-    "detail_level": "overview",
-    "detail_label": "Overview case | Use as a research lead",
+    "additional_sources": [
+      {
+        "title": "Lowe’s Q1 2026 earnings call, p. 6",
+        "url": "https://corporate.lowes.com/sites/lowes-corp/files/Quaterly-results/low-usq-transcript-2026-05-20-1.pdf#page=6"
+      },
+      {
+        "title": "The state of enterprise AI 2025 · Lowe’s",
+        "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/"
+      },
+      {
+        "title": "Lowe’s on X · Mylow · 2025-03-05",
+        "url": "https://x.com/Lowes/status/1897299204428439908"
+      }
+    ],
+    "detail_score": 10,
+    "detail_level": "deep",
+    "detail_label": "Deep case | Key delivery chain is substantially documented",
     "detail_dimensions": {
-      "business_context": 1,
-      "solution_workflow": 0,
-      "technical_workflow": 2,
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
       "human_governance": 1,
-      "measured_outcome": 1,
-      "source_traceability": 1
+      "measured_outcome": 2,
+      "source_traceability": 2
     },
     "missing_details": [
-      "Business context",
-      "Transformation workflow",
-      "Human roles & governance",
-      "Measured outcomes",
-      "Source traceability"
+      "Technical workflow",
+      "Human roles & governance"
     ]
   },
   {
@@ -11526,5 +11528,89 @@
     },
     "missing_details": [],
     "detail_label": "Deep case | Key delivery chain is substantially documented"
+  },
+  {
+    "id": "microsoft-daa-international-001",
+    "company": "daa International",
+    "source": "Microsoft",
+    "industry": "Airport planning and operations advisory",
+    "industry_group": "Transportation, Travel & Logistics",
+    "scenario": "Evidence gathering and report review for airport planning",
+    "fde": "Enterprise deployment",
+    "fde_relation": "Customer deployment. FDE role undisclosed.",
+    "problem": "For the Gia Binh airport project near Hanoi, advisers needed to retrieve prior work and explain options under delivery pressure while preserving specialist validation of forecasts and engineering models.",
+    "solution": "Advisers use Copilot with project information and previous work to prepare draft reports. The team labels and checks reports before advising clients. A separate Copilot Studio agent groups themes in airport feedback for specialists to investigate.",
+    "human": "Advisers validate reports before delivery. Specialists own forecasting and engineering models, investigate feedback and judge implications for investment.",
+    "result": "One employee supporting the Hanoi project told Microsoft she saved hours each week on routine work. No measurement period, team average or controlled construction schedule comparison was disclosed.",
+    "maturity": "In use by the advisory team",
+    "maturity_stage": "In production",
+    "architecture": [
+      "Access permitted project records and previous work",
+      "Prepare analysis and draft reports with Copilot",
+      "Label and verify reports",
+      "Explain options to clients using professional judgment"
+    ],
+    "components": [
+      "Microsoft Copilot",
+      "Work IQ",
+      "Copilot Studio"
+    ],
+    "fde_actions": [
+      "Bring current and prior project material into advisory work",
+      "Build a feedback-theme agent in Copilot Studio",
+      "Label and verify reports before client delivery"
+    ],
+    "reusable": [
+      "Retain a human review step before issuing client advice.",
+      "Track individual time savings separately from project delivery time."
+    ],
+    "evidence": "Microsoft interviews with project participants describe the workflow and perceived savings.",
+    "case_summary": "daa International uses Copilot to assemble project material and draft airport advisory reports. Experts validate models and client advice. A separate feedback agent helps identify issues for investigation.",
+    "evidence_level": "A",
+    "evidence_label": "Level A | Direct case source",
+    "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+    "source_record": {
+      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+      "source_type": "Vendor customer interview",
+      "directness": "Direct case source",
+      "claim_origin": "Customer employees interviewed by Microsoft",
+      "independently_verified": false,
+      "accessed_at": "2026-12-07"
+    },
+    "analysis_boundary": {
+      "business_problem": "Summarized from participant accounts",
+      "solution": "Reported in interviews",
+      "architecture": "Editorial ordering of documented activities",
+      "fde_actions": "Grouped from participants’ reported work",
+      "result": "Self-reported by one employee"
+    },
+    "verification_notes": [
+      "The airport schedule is project context. AI impact on total duration was not measured.",
+      "Report error rates and feedback-agent evaluation results are undisclosed."
+    ],
+    "additional_sources": [
+      {
+        "title": "Microsoft on X · 2026-12-04",
+        "url": "https://x.com/Microsoft/status/2128949965774884868"
+      }
+    ],
+    "detail_score": 9,
+    "detail_level": "standard",
+    "detail_dimensions": {
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
+      "human_governance": 1,
+      "measured_outcome": 1,
+      "source_traceability": 2
+    },
+    "detail_label": "Standard case | Useful reference with remaining gaps",
+    "missing_details": [
+      "Technical workflow",
+      "Human roles & governance",
+      "Measured outcomes"
+    ]
   }
 ]

@@ -1,25 +1,31 @@
 # 当前证据审计
 
-审计记录最近更新于 2026-11-30
+审计记录最近更新于 2026-12-07
 
 ## 当前状态
 
-- 案例总数：128
+- 案例总数：129
 - Datawhale：24
 - Palantir：45
 - OpenAI：34
 - 企业原始材料：17
-- IBM / Microsoft / AWS / Google Cloud：8
-- 深度案例：38
-- 标准案例：77
-- 概览案例：13
-- A级案例级直接来源：108
-- B级官方汇总来源：20
+- IBM / Microsoft / AWS / Google Cloud：9
+- 深度案例：39
+- 标准案例：78
+- 概览案例：12
+- A级案例级直接来源：110
+- B级官方汇总来源：19
 - C/D级：0
 - 已记录独立核验：0
 - 技术方案参考：20
 
 A级表示案例可直接定位，不代表数字经过独立审计。
+
+## 2026-12-07 修订
+
+- 新增 daa International 机场咨询案例。顾问用 Copilot 整理历史项目资料、起草报告并逐份核实后向客户交付。一名员工估计例行事务每周节省数小时；团队平均值与工期收益未知。证据 A，详细度 9。[微软访谈](https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/) · [官方 X 帖](https://x.com/Microsoft/status/2128949965774884868)
+
+- Lowe’s（openai-009）原条目仅提及企业报告。本次补入顾客端与员工端的实际用法、超过 1,700 家门店的上线范围，以及截至 2026 年 5 月 20 日员工端累计超过 500 万次提问。累计使用量来自管理层电话会第 6 页，单次回答的准确率和节省工时仍待核实。证据 B → A，详细度 6 → 10。[公司上线公告](https://corporate.lowes.com/newsroom/press-releases/lowes-deploys-first-scale-ai-assistant-retail-associates-05-05-25) · [财报电话会第 6 页](https://corporate.lowes.com/sites/lowes-corp/files/Quaterly-results/low-usq-transcript-2026-05-20-1.pdf#page=6)
 
 ## 2026-11-30 修订
 
@@ -56,11 +62,11 @@ A级表示案例可直接定位，不代表数字经过独立审计。
 
 ### 2. OpenAI 企业报告复用
 
-3条案例仍共同指向《The State of Enterprise AI 2025》汇总页。应补充案例级客户故事或报告章节位置。
+2条案例仍共同指向《The State of Enterprise AI 2025》汇总页。应补充案例级客户故事或报告章节位置。
 
 ### 3. 独立证据缺失
 
-当前128条均未记录独立核验材料。后续可优先寻找：
+当前129条均未记录独立核验材料。后续可优先寻找：
 
 - 客户财报与监管文件；
 - 客户自己的技术博客或新闻稿；
@@ -76,5 +82,5 @@ A级表示案例可直接定位，不代表数字经过独立审计。
 1. GE Aerospace：区分公司产量增长与Palantir系统贡献。
 2. PG&E：避免把整体野火影响面积下降直接归因于单一平台。
 3. Airbus：核对33%生产加速与17亿美元节省的具体时期和口径。
-4. OpenAI汇总页中的Intercom、Lowe's与Oscar Health。
+4. OpenAI汇总页中的Intercom与Oscar Health。
 5. Palantir首页中的United Airlines、Fujitsu、Walgreens、Lowe's、AT&T、Parexel等案例深链接。

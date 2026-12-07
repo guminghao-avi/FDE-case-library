@@ -4441,88 +4441,90 @@
     "source": "OpenAI",
     "company": "Lowe's",
     "industry": "零售",
-    "scenario": "员工与客户AI体验",
+    "scenario": "Mylow 线上家装咨询与 Companion 门店导购",
     "fde": "企业部署案例",
-    "problem": "大型零售需要把商品、服务和内部知识更快交到员工与客户手中。",
-    "solution": "将OpenAI能力嵌入零售知识与服务场景。",
-    "human": "门店和业务人员处理复杂/责任性任务。",
-    "result": "OpenAI 2025企业AI报告代表案例之一。",
+    "problem": "顾客在选购家装材料时会问到项目步骤、产品规格和门店库存。新员工需要在货架旁回答跨品类的问题，线上顾客也需要能把具体项目和商品联系起来的建议。",
+    "solution": "Lowe’s 在网站和移动应用向顾客提供 Mylow，并将面向员工的 Companion 放到卖场设备上。员工可以当场查询产品和库存，再向顾客解释怎么选。公司随后为员工端增加语音和西班牙语问答。",
+    "human": "顾客可以直接向线上助手提问。到店时由员工结合顾客的项目说明查询商品、解释建议，顾客决定购买哪些材料。",
+    "result": "Lowe’s 在 2025 年 5 月宣布向超过 1,700 家门店的员工推出 Companion。公司在 2026 年 5 月 20 日财报电话会上披露，员工自上线以来累计提问超过 500 万次。公开材料没有给出答对率或每次服务节省的时间。",
     "maturity": "生产级",
-    "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
+    "url": "https://corporate.lowes.com/newsroom/press-releases/lowes-deploys-first-scale-ai-assistant-retail-associates-05-05-25",
     "architecture": [
-      "SOP / 历史案例 / 专家访谈",
-      "文档解析、切分与元数据标注",
-      "Embedding / 语义索引",
-      "按当前问题检索相似案例与规则",
-      "LLM基于证据生成建议并附出处",
-      "专家确认 → 新经验回写知识库"
+      "线上顾客从网站或应用进入 Mylow",
+      "Mylow 按项目回答选材或商品问题",
+      "门店员工用卖场设备打开 Companion 查询商品或库存",
+      "员工结合现场需求向顾客讲解选择"
     ],
     "components": [
-      "知识库/RAG",
-      "Embedding/向量检索",
-      "权限与元数据",
-      "LLM",
-      "专家审核"
+      "Mylow",
+      "Mylow Companion",
+      "员工卖场设备"
     ],
     "fde_actions": [
-      "跟岗识别“什么时候员工会去找老师傅”",
-      "访谈专家，把隐性判断条件转成可检索案例和规则",
-      "设计知识粒度、标签、版本和权限，而不是只做文档上传",
-      "用真实问题做召回率/答案可用性验证",
-      "把反馈、错答和新案例持续回灌"
+      "把顾客端助手接入已有购物入口",
+      "为员工端适配卖场设备并向门店推广",
+      "为卖场问答增加语音和西班牙语支持"
     ],
     "reusable": [
-      "先选高频、高成本、可验证的窄流程",
-      "能用确定性工具验证的步骤，不让模型自评",
-      "高风险动作保留人工责任",
-      "把每次人工修正变成后续可检索的上下文/规则"
+      "按顾客自助与员工服务设计不同入口。",
+      "分别记录门店覆盖、提问量和答案质量。"
     ],
-    "evidence": "公开资料确认业务流程；技术组件为基于公开描述的架构抽象",
-    "case_summary": "这个案例的关键不是单点使用AI，而是把“员工与客户AI体验”重构成可执行、可验证、有人类责任边界的生产工作流。",
+    "evidence": "门店覆盖来自 Lowe’s 上线公告，提问量来自公司季度电话会第 6 页。",
+    "case_summary": "同一零售商部署两种咨询入口。线上助手直接服务顾客，员工助手帮助卖场人员获取产品与库存信息。公司单独披露了员工端的门店覆盖和累计提问量。",
     "industry_group": "零售与消费",
     "maturity_stage": "已上线",
     "fde_relation": "企业部署案例",
-    "evidence_level": "B",
-    "evidence_label": "B级｜官方汇总来源",
+    "evidence_level": "A",
+    "evidence_label": "A级｜案例级直接来源",
     "source_record": {
-      "title": "Lowe's：员工与客户AI体验",
-      "publisher": "OpenAI",
-      "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
-      "source_type": "厂商官方客户材料",
-      "directness": "汇总页或多案例报告",
-      "claim_origin": "厂商或客户公开披露",
+      "title": "Lowe’s deploys first at-scale AI assistant for retail associates",
+      "publisher": "Lowe’s",
+      "url": "https://corporate.lowes.com/newsroom/press-releases/lowes-deploys-first-scale-ai-assistant-retail-associates-05-05-25",
+      "source_type": "企业上线公告",
+      "directness": "案例级直接来源",
+      "claim_origin": "Lowe’s 公司披露",
       "independently_verified": false,
-      "accessed_at": "2026-09-19"
+      "accessed_at": "2026-12-07"
     },
     "analysis_boundary": {
-      "business_problem": "基于公开材料概括",
-      "solution": "基于公开材料概括",
-      "architecture": "公开信息与编辑推演混合",
-      "fde_actions": "FDE视角编辑推演",
-      "result": "厂商或客户披露"
+      "business_problem": "根据企业及厂商案例归纳",
+      "solution": "企业披露的已上线功能",
+      "architecture": "按公开功能整理，后台检索实现未披露",
+      "fde_actions": "根据部署动作整理，实施人员职称未披露",
+      "result": "企业公告及管理层电话会自报"
     },
     "verification_notes": [
-      "公开资料确认业务流程；技术组件为基于公开描述的架构抽象",
-      "当前链接为官方汇总入口，尚需补充可直接定位该案例的深链接或页码。"
+      "超过 500 万次为员工端累计提问量，线上顾客端另计。",
+      "门店覆盖与员工实际使用人数是两种指标，活跃员工数未知。"
     ],
-    "additional_sources": [],
-    "detail_score": 6,
-    "detail_level": "overview",
-    "detail_label": "概览案例｜作为线索使用",
+    "additional_sources": [
+      {
+        "title": "Lowe’s Q1 2026 earnings call, p. 6",
+        "url": "https://corporate.lowes.com/sites/lowes-corp/files/Quaterly-results/low-usq-transcript-2026-05-20-1.pdf#page=6"
+      },
+      {
+        "title": "The state of enterprise AI 2025 · Lowe’s",
+        "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/"
+      },
+      {
+        "title": "Lowe’s on X · Mylow · 2025-03-05",
+        "url": "https://x.com/Lowes/status/1897299204428439908"
+      }
+    ],
+    "detail_score": 10,
+    "detail_level": "deep",
+    "detail_label": "深度案例｜关键链路较完整",
     "detail_dimensions": {
-      "business_context": 1,
-      "solution_workflow": 0,
-      "technical_workflow": 2,
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
       "human_governance": 1,
-      "measured_outcome": 1,
-      "source_traceability": 1
+      "measured_outcome": 2,
+      "source_traceability": 2
     },
     "missing_details": [
-      "业务背景",
-      "改造流程",
-      "人机与治理",
-      "量化结果",
-      "来源可定位性"
+      "技术工作流",
+      "人机与治理"
     ]
   },
   {
@@ -11526,5 +11528,89 @@
       "source_traceability": 2
     },
     "missing_details": []
+  },
+  {
+    "id": "microsoft-daa-international-001",
+    "company": "daa International",
+    "source": "Microsoft",
+    "industry": "机场规划与运营咨询",
+    "industry_group": "交通、旅行与物流",
+    "scenario": "机场规划资料整合与咨询报告复核",
+    "fde": "企业部署案例",
+    "fde_relation": "客户团队实施，未披露 FDE 职称",
+    "problem": "为河内嘉平机场提供规划建议时，咨询团队要在紧张的交付周期内调取以往项目资料、解释方案并与客户沟通，专业预测和工程模型还要由专家验证。",
+    "solution": "顾问在 Copilot 中结合当前项目资料与既有工作形成报告草稿，再标记并核实内容后向客户交付。另一个用 Copilot Studio 建立的助手归纳机场旅客在社交平台上的反馈，供专家决定哪些问题值得调查。",
+    "human": "顾问验证报告后才向客户给出建议；预测、工程建模和投资判断由专业人员负责。旅客反馈中的主题由机场专家调查。",
+    "result": "一位参与河内项目的员工向微软表示，她每周可节省数小时处理例行事务。该数字为个人估计，未披露测量周期、团队平均节省时间或机场建设工期的对照结果。",
+    "maturity": "项目咨询团队实际使用",
+    "maturity_stage": "已上线",
+    "architecture": [
+      "调取有权访问的当前项目与以往工作资料",
+      "在 Copilot 中整理分析与报告草稿",
+      "团队标记并核实报告",
+      "顾问依据专业判断向客户解释方案"
+    ],
+    "components": [
+      "Microsoft Copilot",
+      "Work IQ",
+      "Copilot Studio"
+    ],
+    "fde_actions": [
+      "将项目资料与既有工作纳入顾问工作流",
+      "用 Copilot Studio 建立旅客反馈主题助手",
+      "把报告标记和专家核实放在对客交付前"
+    ],
+    "reusable": [
+      "保留从项目资料到对客建议的人工复核步骤。",
+      "将个人节省的例行工作时间与工程项目交付周期分开记录。"
+    ],
+    "evidence": "微软采访项目参与者，现场工作与收益由受访者披露。",
+    "case_summary": "daa International 用 Copilot 整理机场咨询资料、起草报告，由专家验证模型和建议后交付客户。原文还披露了用旅客反馈寻找调查线索的独立应用。",
+    "evidence_level": "A",
+    "evidence_label": "A级｜案例级直接来源",
+    "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+    "source_record": {
+      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+      "source_type": "厂商客户访谈",
+      "directness": "案例级直接来源",
+      "claim_origin": "客户员工向微软披露",
+      "independently_verified": false,
+      "accessed_at": "2026-12-07"
+    },
+    "analysis_boundary": {
+      "business_problem": "根据项目受访者描述归纳",
+      "solution": "访谈披露",
+      "architecture": "按已披露的工作顺序归纳",
+      "fde_actions": "从受访者实际工作归纳",
+      "result": "单名员工自报"
+    },
+    "verification_notes": [
+      "文中机场建设期限是项目背景，未建立 AI 对总工期的因果关系。",
+      "未披露报告差错率或旅客反馈助手的评测结果。"
+    ],
+    "additional_sources": [
+      {
+        "title": "Microsoft on X · 2026-12-04",
+        "url": "https://x.com/Microsoft/status/2128949965774884868"
+      }
+    ],
+    "detail_score": 9,
+    "detail_level": "standard",
+    "detail_label": "标准案例｜可参考但仍有缺口",
+    "detail_dimensions": {
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
+      "human_governance": 1,
+      "measured_outcome": 1,
+      "source_traceability": 2
+    },
+    "missing_details": [
+      "技术工作流",
+      "人机与治理",
+      "量化结果"
+    ]
   }
 ]
