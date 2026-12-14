@@ -4352,88 +4352,93 @@
     "source": "OpenAI",
     "company": "Intercom",
     "industry": "SaaS/Services",
-    "scenario": "AI customer-service assistant",
+    "scenario": "Fin Voice for customer phone support",
     "fde": "Enterprise deployment",
-    "problem": "Customer service needs to be balanced between quality, response speed and scale.",
-    "solution": "The OpenAI model is embedded in client service products and workflows, and the automated processing of requests can be standardized.",
-    "human": "Complicated issues upgrade of artificial passenger service.",
-    "result": "OpenAI 2025 Enterprise AI report represents one of the cases.",
+    "problem": "Extending text support to calls introduced pauses, interruptions and multi-step requests. Engineers needed to preserve conversational timing and provide a route to a human.",
+    "solution": "In the 2025 report, the voice agent used the Realtime API for responses, interruptions and multi-step tool calls. Intercom’s deployment guide separately describes connecting phone lines, testing and configuring human handoffs.",
+    "human": "Deployment teams configure escalation conditions and destinations. Human agents take transferred calls. Customer-specific routing rules and review samples are undisclosed.",
+    "result": "OpenAI’s 2025 report cites a 48% latency reduction since March and an average of 53% of calls resolved end to end among customers using Fin Voice. Sample size, baseline milliseconds and the client distribution were not provided. In a separate December 2026 A/B test across tens of thousands of calls, Fin reported mean satisfaction of 4.21 versus 3.42 out of five and median time to the first response after connection of 1.30 versus 1.97 seconds.",
     "maturity": "In production",
-    "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
+    "url": "https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf#page=17",
     "architecture": [
-      "Business Data/Documents/System Inputs",
-      "Data cleansing and business semantics",
-      "AI/rules are understood, matched or generated",
-      "Final check or business rule check",
-      "Manual handling of low confidence/high-risk matters",
-      "Turns out to write back the original business process and continue to settle the feedback."
+      "Receive a support call",
+      "Interpret the request and generate a spoken response",
+      "Call tools for multi-step requests",
+      "Route escalations to the configured human destination"
     ],
     "components": [
-      "Enterprise data/documents",
-      "LLM/Semantic Understanding",
-      "Operational rules",
-      "Human-in-the-loop",
-      "Original operational system"
+      "Fin Voice",
+      "Realtime API",
+      "Telephony routing"
     ],
     "fde_actions": [
-      "Take a full workflow with the first line of staff and confirm the real bottlenecks, not just the required documents.",
-      "Inventory of available data, permissions, system interfaces and hidden operating rules",
-      "Dismantling tasks into AI, rules/traditional software, three types of human responsibility",
-      "We'll start with a narrow scene, PoC, and we'll use real samples to verify accuracy and business value.",
-      "Embedded to the original system and designed for abnormal upgrades, feedback and follow-up iterative mechanisms"
+      "Add telephony as a separate channel",
+      "Optimize answer-generation latency",
+      "Configure and test transfers"
     ],
     "reusable": [
-      "HF, high-cost, verifiable narrow-flow selection",
-      "Steps that can be validated with a certainty tool to prevent model self-assessment",
-      "Retain manual responsibility for high-risk actions",
-      "For each manual amendment to follow-up searchable context/rules"
+      "Track voice latency and end-to-end resolution separately."
     ],
-    "evidence": "Public information confirming business processes; technical components are abstract architecture based on public description",
-    "case_summary": "The key to this case is not the single-point use of AI, but the re-establishment of “AI passenger service” as an enforceable, verifiable production stream with boundaries of human responsibility.",
+    "evidence": "Page 17 of the OpenAI report documents the Fin Voice case.",
+    "case_summary": "Intercom extended Fin to phone support. The 2025 report quantifies latency and client call resolution, and the deployment guide describes handoff.",
     "industry_group": "Technology & Software",
     "maturity_stage": "In production",
     "fde_relation": "Enterprise deployment",
-    "evidence_level": "B",
-    "evidence_label": "Level B | Official aggregate source",
+    "evidence_level": "A",
+    "evidence_label": "Level A | Direct case source",
     "source_record": {
-      "title": "Intercom: Ali's customer service",
+      "title": "The state of enterprise AI 2025 · Intercom · p. 17",
       "publisher": "OpenAI",
-      "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
-      "source_type": "Vendors ' official customer information",
-      "directness": "Summary page or multiple case reports",
-      "claim_origin": "Public disclosure by manufacturer or customer",
+      "url": "https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf#page=17",
+      "accessed_at": "2026-12-14",
       "independently_verified": false,
-      "accessed_at": "2026-09-19"
+      "source_type": "Case section in vendor report",
+      "claim_origin": "OpenAI’s 2025 report and Fin’s December 2026 test",
+      "directness": "Direct case source"
     },
     "analysis_boundary": {
-      "business_problem": "Summary based on public material",
-      "solution": "Summary based on public material",
-      "architecture": "Public information mixed with editing",
-      "fde_actions": "FDE perspective editor extension",
-      "result": "Vendor or customer disclosure"
+      "business_problem": "Summarized from case material",
+      "solution": "Reported by participants",
+      "architecture": "Functional reconstruction from published material",
+      "fde_actions": "Grouped from deployment activities, job titles unspecified",
+      "result": "Participant-reported"
     },
     "verification_notes": [
-      "Public information confirming business processes; technical components are abstract architecture based on public description",
-      "The current link is the official aggregation entrance, and a deep link or page number that directly locates the case has yet to be added."
+      "Metrics refer to the 2025 implementation. The evolving deployment guide is used for handoff context only.",
+      "The December comparison uses the previous version as its control. Exact sample count and observation period were not disclosed."
     ],
-    "additional_sources": [],
-    "detail_score": 5,
-    "detail_level": "overview",
-    "detail_label": "Overview case | Use as a research lead",
+    "additional_sources": [
+      {
+        "title": "Deploy Fin Voice",
+        "url": "https://www.intercom.com/help/en/articles/10697275-deploy-fin-voice"
+      },
+      {
+        "title": "The state of enterprise AI 2025",
+        "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/"
+      },
+      {
+        "title": "Fin Voice · December 2026 A/B test",
+        "url": "https://fin.ai/blog/more-natural-conversations-fin-voice"
+      },
+      {
+        "title": "Fin on X · 2026-12-08",
+        "url": "https://x.com/fin_ai/status/2130311655741395327"
+      }
+    ],
+    "detail_score": 10,
+    "detail_level": "deep",
+    "detail_label": "Deep case | Key delivery chain is substantially documented",
     "detail_dimensions": {
-      "business_context": 0,
-      "solution_workflow": 1,
-      "technical_workflow": 2,
-      "human_governance": 0,
-      "measured_outcome": 1,
-      "source_traceability": 1
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
+      "human_governance": 1,
+      "measured_outcome": 2,
+      "source_traceability": 2
     },
     "missing_details": [
-      "Business context",
-      "Transformation workflow",
-      "Human roles & governance",
-      "Measured outcomes",
-      "Source traceability"
+      "Technical workflow",
+      "Human roles & governance"
     ]
   },
   {
@@ -11611,6 +11616,95 @@
       "Technical workflow",
       "Human roles & governance",
       "Measured outcomes"
+    ]
+  },
+  {
+    "id": "enterprise-intercom-fin-support-001",
+    "source": "First-party enterprise source",
+    "company": "Intercom",
+    "industry": "SaaS/Services",
+    "scenario": "Fin in Intercom’s own customer support team",
+    "fde": "Internal enterprise AI deployment",
+    "problem": "As support demand grew, Intercom needed to cover frequent information requests, connect customers to the right specialists and keep answers current at product launch.",
+    "solution": "The team piloted frequent queries with a subset of customers, then expanded coverage. A knowledge manager maintained help content, added developer documentation and procedures, and worked with agents to close gaps. Human requests were routed by skill.",
+    "human": "A knowledge manager maintains content, support agents flag gaps, and specialists handle requests for human assistance and consultative follow-up.",
+    "result": "On March 13, 2026 Intercom’s support leader reported resolution above 25% in its early pilot and above 81% of its own total support volume by the retrospective. The populations differed. A May case study separately reported automation of 83% of total volume.",
+    "maturity": "In production",
+    "url": "https://www.intercom.com/blog/automate-customer-service-while-improving-customer-experience",
+    "architecture": [
+      "Pilot high-volume questions with a subset of customers",
+      "Answer from help content and developer documents",
+      "Route escalations by the skills needed",
+      "Collect content gaps and update knowledge"
+    ],
+    "components": [
+      "Fin",
+      "Help Center",
+      "Developer documentation",
+      "Attributes"
+    ],
+    "fde_actions": [
+      "Pilot before broad rollout",
+      "Assign knowledge ownership",
+      "Build content readiness into launches",
+      "Add developer documentation",
+      "Configure skills-based escalation"
+    ],
+    "reusable": [
+      "Assign ownership for support knowledge.",
+      "Record pilot and rollout denominators."
+    ],
+    "evidence": "Intercom support leadership published a first-party retrospective.",
+    "case_summary": "Intercom’s support team expanded a pilot, assigned knowledge ownership, introduced skills-based handoff and reported resolution at two stages.",
+    "industry_group": "Technology & Software",
+    "maturity_stage": "In production",
+    "fde_relation": "Implemented by Intercom’s own support team",
+    "evidence_level": "A",
+    "evidence_label": "Level A | Direct case source",
+    "source_record": {
+      "title": "Transformation in action: What it takes to automate 81% of your customer service while improving CX",
+      "publisher": "Intercom",
+      "url": "https://www.intercom.com/blog/automate-customer-service-while-improving-customer-experience",
+      "accessed_at": "2026-12-14",
+      "independently_verified": false,
+      "source_type": "First-party retrospective",
+      "claim_origin": "Intercom support leadership",
+      "directness": "Direct case source"
+    },
+    "analysis_boundary": {
+      "business_problem": "Summarized from case material",
+      "solution": "Reported by participants",
+      "architecture": "Functional reconstruction from published material",
+      "fde_actions": "Grouped from deployment activities, job titles unspecified",
+      "result": "Participant-reported"
+    },
+    "verification_notes": [
+      "The 81% denominator is Intercom’s own total support volume.",
+      "Pilot and later figures cover different populations."
+    ],
+    "additional_sources": [
+      {
+        "title": "How Fin’s own support team reached 83% automation",
+        "url": "https://fin.ai/customers/fin-support-team"
+      },
+      {
+        "title": "Fin on X · 2026-05-21",
+        "url": "https://x.com/fin_ai/status/2057548474485203042"
+      }
+    ],
+    "detail_score": 11,
+    "detail_level": "deep",
+    "detail_label": "Deep case | Key delivery chain is substantially documented",
+    "detail_dimensions": {
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
+      "human_governance": 2,
+      "measured_outcome": 2,
+      "source_traceability": 2
+    },
+    "missing_details": [
+      "Technical workflow"
     ]
   }
 ]

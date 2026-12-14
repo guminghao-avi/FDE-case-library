@@ -1,25 +1,30 @@
 # 当前证据审计
 
-审计记录最近更新于 2026-12-07
+审计记录最近更新于 2026-12-14
 
 ## 当前状态
 
-- 案例总数：129
+- 案例总数：130
 - Datawhale：24
 - Palantir：45
 - OpenAI：34
-- 企业原始材料：17
+- 企业原始材料：18
 - IBM / Microsoft / AWS / Google Cloud：9
-- 深度案例：39
+- 深度案例：41
 - 标准案例：78
-- 概览案例：12
-- A级案例级直接来源：110
-- B级官方汇总来源：19
+- 概览案例：11
+- A级案例级直接来源：112
+- B级官方汇总来源：18
 - C/D级：0
 - 已记录独立核验：0
 - 技术方案参考：20
 
 A级表示案例可直接定位，不代表数字经过独立审计。
+
+## 2026-12-14 修订
+
+- 原 Intercom 条目（openai-008）只提及汇总报告。本次定位到报告第 17 页的 Fin Voice 电话产品案例，并补入 12 月新旧版本对照：数万通客服电话中，平均满意度由 3.42 升至 4.21（满分 5），接通后首次回应的中位时间由 1.97 秒降至 1.30 秒。两项结果由 Fin 披露。证据 B → A，详细度 5 → 10。[报告第 17 页](https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf#page=17) · [12 月测试](https://fin.ai/blog/more-natural-conversations-fin-voice)
+- 新增 Intercom 自有客服团队的部署，记录从部分客户试点到知识维护、按技能转人工的过程。3 月复盘披露 Fin 解决超过 81% 的自有客服咨询；5 月案例以总咨询量为分母报告 83% 自动化率。证据 A，详细度 11。[内部复盘](https://www.intercom.com/blog/automate-customer-service-while-improving-customer-experience) · [自用案例](https://fin.ai/customers/fin-support-team)
 
 ## 2026-12-07 修订
 
@@ -62,11 +67,11 @@ A级表示案例可直接定位，不代表数字经过独立审计。
 
 ### 2. OpenAI 企业报告复用
 
-2条案例仍共同指向《The State of Enterprise AI 2025》汇总页。应补充案例级客户故事或报告章节位置。
+1条案例仍指向《The State of Enterprise AI 2025》汇总页。应补充案例级客户故事或报告章节位置。
 
 ### 3. 独立证据缺失
 
-当前129条均未记录独立核验材料。后续可优先寻找：
+当前130条均未记录独立核验材料。后续可优先寻找：
 
 - 客户财报与监管文件；
 - 客户自己的技术博客或新闻稿；
@@ -82,5 +87,5 @@ A级表示案例可直接定位，不代表数字经过独立审计。
 1. GE Aerospace：区分公司产量增长与Palantir系统贡献。
 2. PG&E：避免把整体野火影响面积下降直接归因于单一平台。
 3. Airbus：核对33%生产加速与17亿美元节省的具体时期和口径。
-4. OpenAI汇总页中的Intercom与Oscar Health。
+4. OpenAI汇总页中的Oscar Health。
 5. Palantir首页中的United Airlines、Fujitsu、Walgreens、Lowe's、AT&T、Parexel等案例深链接。
