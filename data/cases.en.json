@@ -4624,87 +4624,83 @@
     "source": "OpenAI",
     "company": "Oscar Health",
     "industry": "Medical/insurance",
-    "scenario": "Medical insurance operations and knowledge work",
+    "scenario": "Member benefits and cost inquiries with human escalation",
     "fde": "Enterprise deployment",
-    "problem": "The insurance and medical operating process is a dense version and complex rule.",
-    "solution": "Use of OpenAI capabilities for knowledge, operation and automation scenarios.",
-    "human": "Medical and insurance professionals retain high-risk judgements.",
-    "result": "OpenAI 2025 Enterprise AI report represents one of the cases.",
+    "problem": "Members needed coverage details, cost estimates and help finding a doctor. Relevant information was spread across portals, benefit documents and support records.",
+    "solution": "Oscar connected member-facing chatbots to internal systems. Medical records, claims and prior support interactions inform personalized responses. Members can be escalated to providers or care guides for further help.",
+    "human": "The assistant explains coverage and costs. Providers or care guides take escalations. The report does not specify routing thresholds.",
+    "result": "OpenAI’s 2025 report says 58% of benefits questions received an instant answer and 39% of benefits messages were handled without human escalation. It gives no measurement period, sample size, pre-launch baseline or answer accuracy.",
     "maturity": "In production",
-    "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
+    "url": "https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf#page=21",
     "architecture": [
-      "EHR/Bed/Personnel/Operational Incident Data",
-      "Harmonization of patients with operating entities",
-      "Real-time status + prediction/rules/AI analysis",
-      "Recommendations by clinical/operational priority",
-      "Medical/operator identification and execution",
-      "Rewrite the results and monitor them on an ongoing basis"
+      "Receive a benefits or cost question",
+      "Access relevant Oscar records",
+      "Respond using member-specific context",
+      "Escalate to a care guide or provider when needed"
     ],
     "components": [
-      "Medical data set",
-      "Ontology/Unified Entity",
-      "Projections/rules/AI",
-      "Audit of authority",
-      "Clinical/operational workstations"
+      "Member chatbots",
+      "Medical and claims records",
+      "Support history",
+      "Human escalation"
     ],
     "fde_actions": [
-      "Common definition of issues and security boundaries with clinical/operational teams",
-      "Address measurable operational bottlenecks and avoid placing AI under the responsibility of diagnosing",
-      "Get data access and real-time updates.",
-      "Design of warning, recommendation and manual confirmation mechanisms",
-      "Receiving and inspection using operational indicators such as length of hospitalization, bed turnover, etc."
+      "Map recurring cross-channel questions",
+      "Connect claims and service history to inform replies",
+      "Provide a handoff path for follow-up"
     ],
     "reusable": [
-      "It's usually easier to quantify medical AI's first entry from an operating closed loop.",
-      "Clinical responsibility must remain with human professionals.",
-      "Competence, audit, real-time and data quality are as important as models"
+      "Measure response speed, escalation and accuracy separately.",
+      "Preserve distinct denominators for questions and messages."
     ],
-    "evidence": "Public information confirming business processes; technical components are abstract architecture based on public description",
-    "case_summary": "The key to this case is not the single-point use of AI, but the re-establishment of “medical insurance operations and knowledge” as an enforceable, verifiable production stream with boundaries of human responsibility.",
+    "evidence": "Page 21 of OpenAI’s report documents the Oscar Health workflow and both metrics.",
+    "case_summary": "Oscar connects benefits inquiries to member records and provides human handoff. Its reported metrics cover instant answers to questions and messages handled without escalation.",
     "industry_group": "Healthcare & Life Sciences",
     "maturity_stage": "In production",
     "fde_relation": "Enterprise deployment",
-    "evidence_level": "B",
-    "evidence_label": "Level B | Official aggregate source",
+    "evidence_level": "A",
+    "evidence_label": "Level A | Direct case source",
     "source_record": {
-      "title": "Oscar Health: Health insurance operations and knowledge work",
+      "title": "The state of enterprise AI 2025 · Oscar Health · p. 21",
       "publisher": "OpenAI",
-      "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
-      "source_type": "Vendors ' official customer information",
-      "directness": "Summary page or multiple case reports",
-      "claim_origin": "Public disclosure by manufacturer or customer",
+      "source_type": "Case section in a vendor report",
+      "url": "https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf#page=21",
+      "directness": "Direct case source",
+      "claim_origin": "Reported by OpenAI",
       "independently_verified": false,
-      "accessed_at": "2026-09-19"
+      "accessed_at": "2026-12-28"
     },
     "analysis_boundary": {
-      "business_problem": "Summary based on public material",
-      "solution": "Summary based on public material",
-      "architecture": "Public information mixed with editing",
-      "fde_actions": "FDE perspective editor extension",
-      "result": "Vendor or customer disclosure"
+      "business_problem": "Report description",
+      "solution": "Report disclosure",
+      "architecture": "Functional sequence summarized from the report",
+      "fde_actions": "Inferred from the workflow. FDE role unconfirmed.",
+      "result": "Vendor-reported metrics"
     },
     "verification_notes": [
-      "Public information confirming business processes; technical components are abstract architecture based on public description",
-      "The current link is the official aggregation entrance, and a deep link or page number that directly locates the case has yet to be added."
+      "Questions and messages are distinct units. Subtracting the figures cannot establish a handoff rate.",
+      "The figures describe the 2025 implementation. Later versions require separate evidence."
     ],
-    "additional_sources": [],
-    "detail_score": 4,
-    "detail_level": "overview",
-    "detail_label": "Overview case | Use as a research lead",
+    "additional_sources": [
+      {
+        "title": "The state of enterprise AI 2025",
+        "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/"
+      }
+    ],
+    "detail_score": 10,
+    "detail_level": "deep",
+    "detail_label": "Deep case | Key delivery chain is substantially documented",
     "detail_dimensions": {
-      "business_context": 0,
-      "solution_workflow": 0,
-      "technical_workflow": 2,
-      "human_governance": 0,
-      "measured_outcome": 1,
-      "source_traceability": 1
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
+      "human_governance": 1,
+      "measured_outcome": 2,
+      "source_traceability": 2
     },
     "missing_details": [
-      "Business context",
-      "Transformation workflow",
-      "Human roles & governance",
-      "Measured outcomes",
-      "Source traceability"
+      "Technical workflow",
+      "Human roles & governance"
     ]
   },
   {

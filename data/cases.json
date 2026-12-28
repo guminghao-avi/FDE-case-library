@@ -4624,87 +4624,83 @@
     "source": "OpenAI",
     "company": "Oscar Health",
     "industry": "医疗/保险",
-    "scenario": "医疗保险运营与知识工作",
+    "scenario": "会员保险权益与费用咨询、人工转接",
     "fde": "企业部署案例",
-    "problem": "保险与医疗运营流程文本密集、规则复杂。",
-    "solution": "将OpenAI能力用于知识、运营和自动化场景。",
-    "human": "医疗与保险专业人员保留高风险判断。",
-    "result": "OpenAI 2025企业AI报告代表案例之一。",
+    "problem": "会员想了解保险能覆盖哪些服务、预计花费多少、该找哪位医生。原来这些信息分散在会员门户、保险权益文件和客服记录中，会员很难快速找到与自己相关的答案。",
+    "solution": "Oscar 把面向会员的对话助手接入内部系统，结合病历、理赔记录和以往客服互动回答个性化问题。需要进一步协助时，会员可转给医疗服务人员或会员服务专员。",
+    "human": "助手负责解释保障和费用信息，医疗服务人员或会员服务专员接手需要进一步处理的问题。报告未披露具体的转接阈值。",
+    "result": "OpenAI 2025 年报告披露，58% 的保险权益问题得到即时答复，39% 的保险权益消息无需转人工即可处理。报告没有列出统计周期、样本量、上线前基线或答案准确率。",
     "maturity": "生产级",
-    "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
+    "url": "https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf#page=21",
     "architecture": [
-      "EHR/床位/人员/运营事件数据",
-      "统一患者与运营实体",
-      "实时状态 + 预测/规则/AI分析",
-      "按临床/运营优先级产生建议",
-      "医护/运营人员确认与执行",
-      "结果回写并持续监测"
+      "会员询问保险权益或费用",
+      "助手从 Oscar 内部系统获取相关记录",
+      "结合会员情况生成答复",
+      "需要进一步帮助时转给服务专员或医疗服务人员"
     ],
     "components": [
-      "医疗数据集成",
-      "Ontology/统一实体",
-      "预测/规则/AI",
-      "权限审计",
-      "临床/运营工作台"
+      "会员对话助手",
+      "病历与理赔记录",
+      "客服互动记录",
+      "人工转接"
     ],
     "fde_actions": [
-      "与临床/运营团队共同定义问题和安全边界",
-      "先解决可度量的运营瓶颈，避免让AI承担诊断责任",
-      "打通数据权限与实时更新",
-      "设计告警、建议和人工确认机制",
-      "用住院时长、床位周转等业务指标验收"
+      "梳理会员跨渠道查询的常见问题",
+      "连接理赔与客服记录以支持个性化回答",
+      "为需继续跟进的咨询保留人工入口"
     ],
     "reusable": [
-      "医疗AI先从运营闭环切入通常更容易量化",
-      "临床责任必须留在人类专业人员",
-      "权限、审计、实时性和数据质量与模型同等重要"
+      "分别记录答复速度、转人工情况和答案准确率。",
+      "统计问题与消息时保留各自分母。"
     ],
-    "evidence": "公开资料确认业务流程；技术组件为基于公开描述的架构抽象",
-    "case_summary": "这个案例的关键不是单点使用AI，而是把“医疗保险运营与知识工作”重构成可执行、可验证、有人类责任边界的生产工作流。",
+    "evidence": "OpenAI 企业报告第 21 页的 Oscar Health 专题列明流程和两项指标。",
+    "case_summary": "Oscar 将保险权益咨询接入会员记录，必要时由人工接手。报告分别披露了即时回答的问题占比和无需转人工的消息占比。",
     "industry_group": "医疗与生命科学",
     "maturity_stage": "已上线",
     "fde_relation": "企业部署案例",
-    "evidence_level": "B",
-    "evidence_label": "B级｜官方汇总来源",
+    "evidence_level": "A",
+    "evidence_label": "A级｜案例级直接来源",
     "source_record": {
-      "title": "Oscar Health：医疗保险运营与知识工作",
+      "title": "The state of enterprise AI 2025 · Oscar Health · p. 21",
       "publisher": "OpenAI",
-      "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/",
-      "source_type": "厂商官方客户材料",
-      "directness": "汇总页或多案例报告",
-      "claim_origin": "厂商或客户公开披露",
+      "source_type": "企业报告逐案例章节",
+      "url": "https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf#page=21",
+      "directness": "案例级直接来源",
+      "claim_origin": "OpenAI 报告披露",
       "independently_verified": false,
-      "accessed_at": "2026-09-19"
+      "accessed_at": "2026-12-28"
     },
     "analysis_boundary": {
-      "business_problem": "基于公开材料概括",
-      "solution": "基于公开材料概括",
-      "architecture": "公开信息与编辑推演混合",
-      "fde_actions": "FDE视角编辑推演",
-      "result": "厂商或客户披露"
+      "business_problem": "报告描述",
+      "solution": "报告披露",
+      "architecture": "依报告整理的功能顺序",
+      "fde_actions": "据公开流程归纳，未披露 FDE 职称",
+      "result": "厂商报告披露"
     },
     "verification_notes": [
-      "公开资料确认业务流程；技术组件为基于公开描述的架构抽象",
-      "当前链接为官方汇总入口，尚需补充可直接定位该案例的深链接或页码。"
+      "两项指标的统计单位分别是问题和消息，无法相减推算转人工比例。",
+      "数据对应 2025 年报告中的会员助手，后续版本需另行核实。"
     ],
-    "additional_sources": [],
-    "detail_score": 4,
-    "detail_level": "overview",
-    "detail_label": "概览案例｜作为线索使用",
+    "additional_sources": [
+      {
+        "title": "The state of enterprise AI 2025",
+        "url": "https://openai.com/business/guides-and-resources/the-state-of-enterprise-ai-2025-report/"
+      }
+    ],
+    "detail_score": 10,
+    "detail_level": "deep",
+    "detail_label": "深度案例｜关键链路较完整",
     "detail_dimensions": {
-      "business_context": 0,
-      "solution_workflow": 0,
-      "technical_workflow": 2,
-      "human_governance": 0,
-      "measured_outcome": 1,
-      "source_traceability": 1
+      "business_context": 2,
+      "solution_workflow": 2,
+      "technical_workflow": 1,
+      "human_governance": 1,
+      "measured_outcome": 2,
+      "source_traceability": 2
     },
     "missing_details": [
-      "业务背景",
-      "改造流程",
-      "人机与治理",
-      "量化结果",
-      "来源可定位性"
+      "技术工作流",
+      "人机与治理"
     ]
   },
   {

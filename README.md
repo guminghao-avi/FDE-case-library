@@ -14,9 +14,9 @@
 
 当前收录 **130 条**案例。首页首先按案例详细程度分为：
 
-- 深度案例：41 条
+- 深度案例：42 条
 - 标准案例：78 条
-- 概览案例：11 条
+- 概览案例：10 条
 
 来源包括：
 
@@ -156,9 +156,9 @@ Cases marked `⚙ Technical reference` are a stricter subset of deep cases. Thei
 
 The repository contains **130 cases**, grouped by disclosed level of detail:
 
-- Deep cases: 41
+- Deep cases: 42
 - Standard cases: 78
-- Overview cases: 11
+- Overview cases: 10
 
 Source coverage:
 
